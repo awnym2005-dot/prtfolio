@@ -129,3 +129,4 @@ When grading this project on Coursera, please verify:
 - [x] **Semantics & Responsiveness:** Clean layout templates that resize smoothly on mobile viewports.
 - [x] **Git Repository:** Committed under clean, organized tracking.
 - [x] **Comments & Structure:** Perfectly organized component structures and inline comments explaining complex code.
+# prtfolio
